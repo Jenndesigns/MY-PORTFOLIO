@@ -62,7 +62,25 @@ body {
     text-decoration: underline;
     text-decoration-thickness: 3px;
 }
+#Phone{
+    font-weight: bold;
+}
 
+#Email{
+    font-weight: bold;
+}
+
+#LinkedIn{
+    font-weight: bold;
+}
+
+#Portfolio{
+    font-weight: bold;
+}
+
+#Location{
+    font-weight: bold;
+}
 .contact-info ul {
     position: relative;
 }
